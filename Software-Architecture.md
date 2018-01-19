@@ -1,4 +1,4 @@
-The architecture is implemented according to the design seen below:
+The architecture is implemented according to the service oriented design seen below:
 ![design](https://github.com/intro-sde/documentation/blob/master/architecture_design.png)
 
 The majority of the services are implemented in a RESTful approach, while only the user registration service is a SOAP service.
