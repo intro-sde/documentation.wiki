@@ -23,7 +23,7 @@ We created three services to capture the business logic of this application:
 
 ### Process Centric Layer
 The high level work-flow of the application is described in the below BPMN diagram:
-![bpmn](https://github.com/intro-sde/documentation/blob/master/Process_centric_BPMN(1).png)
+![bpmn](https://github.com/intro-sde/documentation/blob/master/Process_centric_BPMN(2).png)
 
 ### Telegram bot
 ??
