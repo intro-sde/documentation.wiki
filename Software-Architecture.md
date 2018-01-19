@@ -1,4 +1,7 @@
-//  diagram
+The architecture is implemented according to the design seen below:
+![design](https://github.com/intro-sde/documentation/blob/master/architecture_design.png)
+
+The majority of the services are implemented in a RESTful approach, while only the user registration service is a SOAP service.
 
 ## Layers
 
@@ -7,7 +10,8 @@ We use Recombee API and database to store users, items, preference and ratings. 
 
 ### Adapter Layer
 We use Recombee extensively, therefore we created two adapter services:
-1. [storage-ws](https://github.com/intro-sde/storage-ws)
-2. [recombee-adapter-ws](https://github.com/intro-sde/recombee-adapter-ws)
+1. [storage-ws](https://github.com/intro-sde/storage-ws) for handling the CRUD operation on the collection. It also serves as a wrapper around Recombee Obejcts so that we are not exposed directly to change in the Recombee SDK.
+2. [recombee-adapter-ws](https://github.com/intro-sde/recombee-adapter-ws) serves as a wrapper around the Recombee recommendations.
 
-rest vs soap
+
+
