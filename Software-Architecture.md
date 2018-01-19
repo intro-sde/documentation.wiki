@@ -25,8 +25,9 @@ We created three services to capture the business logic of this application:
 The high level work-flow of the application is described in the below BPMN diagram:
 ![bpmn](https://github.com/intro-sde/documentation/blob/master/Process_centric_BPMN(3).png)
 
-### Telegram bot
+### Recommbot - Telegram bot user interface
 ??
+process centric?
 
 
 
