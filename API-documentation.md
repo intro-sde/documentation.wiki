@@ -5,8 +5,9 @@ https://sde-storage-ws.herokuapp.com/rdb/users:
   `GET /all`  Lists all user in database.
 
 Success Response:
-- Code: `200 `
- - Content: `        [
+
+Code: `200 `
+Content: `[
          {
           "userId":"1",
           "firstname":"Julia",
