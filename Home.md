@@ -6,3 +6,5 @@ Our application has a Telegram bot(Recommbot) userinterface communicating with t
 
 The majority of the services are implemented in a RESTful approach, while the user registration service is a SOAP service. 
 
+The services are deployed to Heroku via war deployment.
+
