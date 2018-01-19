@@ -1,8 +1,8 @@
 # Storage
 
-https://sde-storage-ws.herokuapp.com/rdb/users/all:
+https://sde-storage-ws.herokuapp.com/rdb/users:
 
-  `GET`  Lists all user in database.
+  `GET /all`  Lists all user in database.
 
 Success Response:
 - Code: `200 `
