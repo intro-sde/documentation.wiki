@@ -1,7 +1,7 @@
 For storage we used Recombee's catalog listing to store users and items, Bookmarks for preferences and Rating.
 
 The Logical Data Model diagram for our application:
-![LDM]()
+![LDM](https://github.com/intro-sde/documentation/blob/master/LDM.png)
 
 ## Items
 Majority of the items are located in Italian cities. We collected the data from two external APIs and uploaded to Recombee database:
