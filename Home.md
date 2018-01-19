@@ -8,5 +8,5 @@ The majority of the services are implemented in a RESTful approach, while the us
 
 The services are deployed to Heroku via war deployment.
 
-Project requirements available at https://docs.google.com/document/d/1PD7TAWSSvPgMwUHrqFyYOrbiLag_rbeQ3RUiO2eXUQU/edit#heading=h.qkv3ikynljjm.
+Project requirements available in this [document](https://docs.google.com/document/d/1PD7TAWSSvPgMwUHrqFyYOrbiLag_rbeQ3RUiO2eXUQU/edit#heading=h.qkv3ikynljjm).
 
