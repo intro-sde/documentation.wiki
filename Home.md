@@ -10,3 +10,4 @@ The services are deployed to Heroku via war deployment.
 
 Project requirements available in this [document](https://docs.google.com/document/d/1PD7TAWSSvPgMwUHrqFyYOrbiLag_rbeQ3RUiO2eXUQU/edit#heading=h.qkv3ikynljjm).
 
+We extensively user Recombee API (version 1.6.0), available at: https://docs.recombee.com/api.html.
