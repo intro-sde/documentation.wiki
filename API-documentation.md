@@ -7,7 +7,9 @@ https://sde-storage-ws.herokuapp.com/rdb/users:
 Success Response:
 
 Code: `200 `
-Content: `[
+Content: 
+```json
+        [
          {
           "userId":"1",
           "firstname":"Julia",
@@ -36,4 +38,5 @@ Content: `[
           "email":"Renu@gmail.com",
           "birthyear":"1991"
          }
-        ]`
+        ]
+```
