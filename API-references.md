@@ -1,4 +1,6 @@
-[Storage API](https://github.com/intro-sde/storage-ws/wiki)
+[Activity recommendation process API](https://github.com/intro-sde/activity-rec-pws)
+
+[Restaurant recommendation process API](https://github.com/intro-sde/restaurant-rec-pws)
 
 [User registration API](https://github.com/intro-sde/user-registration-ws/wiki)
 
@@ -8,3 +10,4 @@
 
 [Item search API](https://github.com/intro-sde/item-search-ws/wiki)
 
+[Storage API](https://github.com/intro-sde/storage-ws/wiki)
