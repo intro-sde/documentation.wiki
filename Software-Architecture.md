@@ -22,12 +22,17 @@ We created three services to capture the business logic of this application:
 3. [recommendation-ws](https://github.com/intro-sde/recommendation-ws) serves as the main recommendation engine.
 
 ### Process Centric Layer
+There are two process centric services, one for activity recommendation and one for restaurants:
+1. [activity-rec-pws](https://github.com/intro-sde/activity-rec-pws) for integrating user registration, quote retrieval, activity recommendation and getting feedback from user.
+2. [restaurant-rec-pws](https://github.com/intro-sde/restaurant-rec-pws) for integrating user registration, quote retrieval, restaurant recommendation and getting feedback from user.
+
+Now user registration and saving feedback are the same for both types, but if we wanted to extend the application we might need to ask for different data from user during registration or ask for feedback in different ways.
+
 The high level work-flow of the application is described in the below BPMN diagram:
-![bpmn](https://github.com/intro-sde/documentation/blob/master/Process_centric_BPMN(3).png)
+![bpmn](https://github.com/intro-sde/documentation/blob/master/Process_centric_BPMN.png)
 
 ### Recommbot - Telegram bot user interface
-??
-process centric?
+This layer collects input from users and transfers user actions to RESTful HTTP requests or SOAP operations that are sent to either of the two process centric services. For more details see [Recommbot-UI](https://github.com/intro-sde/RecommBot-UI).
 
 
 
