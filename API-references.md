@@ -1,6 +1,6 @@
-[Activity recommendation process API](https://github.com/intro-sde/activity-rec-pws)
+[Activity recommendation process API](https://github.com/intro-sde/activity-rec-pws/wiki)
 
-[Restaurant recommendation process API](https://github.com/intro-sde/restaurant-rec-pws)
+[Restaurant recommendation process API](https://github.com/intro-sde/restaurant-rec-pws/wiki)
 
 [User registration API](https://github.com/intro-sde/user-registration-ws/wiki)
 
