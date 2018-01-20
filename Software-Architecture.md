@@ -1,5 +1,5 @@
 The architecture is implemented according to the service oriented design seen below:
-![design](https://github.com/intro-sde/documentation/blob/master/architecture_design.png)
+![design](https://github.com/intro-sde/documentation/blob/master/Architecture_Design.png)
 
 The majority of the services are implemented in a RESTful approach, while only the user registration service is a SOAP service.
 
@@ -29,7 +29,7 @@ There are two process centric services, one for activity recommendation and one 
 Now user registration and saving feedback are the same for both types, but if we wanted to extend the application we might need to ask for different data from user during registration or ask for feedback in different ways.
 
 The high level work-flow of the application is described in the below BPMN diagram:
-![bpmn](https://github.com/intro-sde/documentation/blob/master/Process_centric_BPMN.png)
+![bpmn](https://github.com/intro-sde/documentation/blob/master/Process_Centric_BPMN.png)
 
 ### Recommbot - Telegram bot user interface
 This layer collects input from users and transfers user actions to RESTful HTTP requests or SOAP operations that are sent to either of the two process centric services. For more details see [Recommbot-UI](https://github.com/intro-sde/RecommBot-UI).
