@@ -32,7 +32,7 @@ The high level work-flow of the application is described in the below BPMN diagr
 ![bpmn](https://github.com/intro-sde/documentation/blob/master/Process_Centric_BPMN.png)
 
 ### Recommbot - Telegram bot user interface
-This layer collects input from users and transfers user actions to RESTful HTTP requests or SOAP operations that are sent to either of the two process centric services. For more details see [Recommbot-UI](https://github.com/intro-sde/RecommBot-UI).
+This layer collects input from users and transfers user actions to RESTful HTTP requests that are sent to either of the two process centric services. For more details see [Recommbot-UI](https://github.com/intro-sde/RecommBot-UI).
 
 
 
